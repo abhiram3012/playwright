@@ -1,0 +1,32 @@
+[
+  {
+    "first_name": "John",
+    "middle_name": "Paul",
+    "last_name": "Doe",
+    "emp_no": "982"
+  },
+  {
+    "first_name": "Jane",
+    "middle_name": "Marie",
+    "last_name": "Smith",
+    "emp_no": "12366"
+  },
+  {
+    "first_name": "Michael",
+    "middle_name": "James",
+    "last_name": "Johnson",
+    "emp_no": "1230"
+  },
+  {
+    "first_name": "Emily",
+    "middle_name": "Grace",
+    "last_name": "Williams",
+    "emp_no": "1239"
+  },
+  {
+    "first_name": "David",
+    "middle_name": "Lee",
+    "last_name": "Brown",
+    "emp_no": "1238"
+  }
+]
